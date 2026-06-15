@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+  
+    Portfolio - Rockbox Database Tool
+  </title>
+  <link rel="stylesheet" href="https://benjamin5215.github.io/style.css?h=d6d33ca45fc02e29ca5f">
+  <script tyoe="text/javascript" src="https://benjamin5215.github.io/expandable_block.js" defer></script>
+</head>
+
+<body>
+  <div class="body_column">
+    <header>
+      <h1>Portfolio</h1>
+      <div class="nav_links">
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/">Home</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/projects">All Projects</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags">Tags</a>
+        <a class="button" href = "https://github.com/benjamin5215">Github</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        
+  <hr>
+  <div class="title_block">
+    
+      <img class="title_image" src ="
+  
+    
+  
+
+  
+  
+    
+    
+  
+
+  https:&#x2F;&#x2F;benjamin5215.github.io&#x2F;processed_images&#x2F;icon.fbf2a8dc9ac2c51e.png
+"/>
+    
+
+    <div class="title_content">
+      <h1 class="title">
+        Rockbox Database Tool
+      </h1>
+      
+        <p class="subtitle"><strong>2026</strong></p>
+      
+  
+      <div class="nav_links">
+        
+  
+        
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/rust">Rust</a>
+                  
+        
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/tools">Tools</a>
+                  
+        
+      </div>
+    </div>
+  </div>
+
+  <hr>
+  
+  <div class="content_block">
+    <p><a rel="external" href="https://github.com/benjamin5215/rockbox_database_tool">Find the Code here</a></p>
+<br>
+<hr />
+<p>With an interest in using a separate device to listen to music, I bought a DAP (digital audio
+player) and installed RockBox onto it, a free, open source, and feature rich OS for DAPs.</p>
+<p>So far, it's been a ver enjoyable experience. However, while RockBox has most of the features
+I could want, I have had some issues with easily accessing some of them. Primarily these features
+are playlist creation and editing, and setting song ratings/scores.</p>
+<p>As such, after an unfortunate misunderstanding of some external software that caused all of
+my tediously added song ratings to be wiped, I was inspired to write my own external software
+that would be used to rate songs and more easily create and format playlists.</p>
+<br> 
+<hr />
+<p>A database of song data is automatically generated into a database stored across 11 files. 10
+of these files have the same structure with the last file being the master index which links
+them all together. These files are all in binary.</p>
+<p><a rel="external" href="https://www.rockbox.org/wiki/TagcacheDBFormat">This page on the rockbox wiki</a> lists the
+database files and their file structures. Without this information, I probably wouldn't have
+been able to deserialize the files to readable data.</p>
+<p>The software I wrote reads and deserializes each of these files. Each database file can be
+individually viewed or songs can be viewed by album.</p>
+<figure>
+  <img src="img1.png">
+  <figcaption>Database Index</figcaption>
+</figure>
+<figure>
+  <img src="img2.png">
+  <figcaption>Artists Database File</figcaption>
+</figure>
+<figure>
+  <img src="img3.png">
+  <figcaption>List of all inspectable albums</figcaption>
+</figure>
+<figure>
+  <img src="img4.png">
+  <figcaption>Inspecting all songs within an album</figcaption>
+</figure>
+<p>Currently, this software only reads and displays the database data. My next step is serializing
+the data again so that it can be edited and saved.</p>
+<br>
+<hr />
+<h2 id="database-file-format">Database File Format</h2>
+<br>
+<p><a rel="external" href="https://www.rockbox.org/wiki/TagcacheDBFormat">The article linked above</a> lists what each
+database file is for and its structure. The following is an extract from that page about each
+database (minus the database index).</p>
+<blockquote>
+<h2 id="files">Files</h2>
+<p>The database is comprised of ten files under .rockbox, namely</p>
+<ul>
+<li>database_0.tcd (artist)</li>
+<li>database_1.tcd (album)</li>
+<li>database_2.tcd (genre)</li>
+<li>database_3.tcd (title)</li>
+<li>database_4.tcd (filename)</li>
+<li>database_5.tcd (composer)</li>
+<li>database_6.tcd (comment)</li>
+<li>database_7.tcd (albumartist)</li>
+<li>database_8.tcd (grouping)</li>
+<li>database_12.tcd (canonical artist (virtual tag))</li>
+<li>database_idx.tcd</li>
+</ul>
+<p>0-8, 12 are associated with specific tags (noted in parentheses after them), and idx is the master index. There appear to be various mappings that occur for tags that don't exist in a file.</p>
+</blockquote>
+<blockquote>
+<h2 id="tag-file-format">Tag file format</h2>
+<p>The tag files share the following common format:</p>
+<p>Header:</p>
+<table><thead><tr><th>Bytes</th><th>Content</th></tr></thead><tbody>
+<tr><td>4</td><td>Database version</td></tr>
+<tr><td>4</td><td>Size (in bytes) of the non-header part of the file</td></tr>
+<tr><td>4</td><td>Number of entries in the file</td></tr>
+</tbody></table>
+<p>Entry:</p>
+<table><thead><tr><th>Bytes</th><th>Content</th></tr></thead><tbody>
+<tr><td>4</td><td>Length (in bytes) of the data portion of the entry</td></tr>
+<tr><td>4</td><td>Index of the item in the master index</td></tr>
+<tr><td>variable</td><td>The entry's data</td></tr>
+<tr><td><br></td><td></td></tr>
+</tbody></table>
+<ul>
+<li>The "Index of the item in the master index" only applies to database_3 and _4.tcd. In the other files, this bytes are always 0xFFFFFFFF</li>
+<li>The tag entry's data is encoded in Unicode</li>
+<li>The tag entry's data ends with a null byte</li>
+<li>The tag entry's data is always padded with Xes (after the null byte) so that the data length is 4+8*n (where n is an integer). This is needed to lower memory requirements while building a lookup table in tagcache commit stage.
+<ul>
+<li>As of 3.8.1, database_4.tcd (filenames) does not add this padding. All other files do have this padding.</li>
+</ul>
+</li>
+<li>If a file does not have data for a tag, the string "<Untagged>" is used instead</li>
+</ul>
+</blockquote>
+<hr />
+<p>As a funny side note, I caught myself an alarming amount of times writing album as 'albumn'. I
+assumed it was from all the times in other projects writing the word column. After working on
+a different project, I did then find myself writing column as 'colum' on occasion.</p>
+
+  </div>
+
+
+      </div>
+    </section>
+  </div>
+</body>

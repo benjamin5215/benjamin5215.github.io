@@ -3,9 +3,12 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Portfolio - Ben Roberts</title>
-  <link rel="stylesheet" href="https://brackenlo.github.io/style.css?h=1078e384f8f47e7466e6">
-  <script tyoe="text/javascript" src="https://brackenlo.github.io/expandable_block.js" defer></script>
+  <title>
+  
+    Portfolio - A Star Unreal Project
+  </title>
+  <link rel="stylesheet" href="https://benjamin5215.github.io/style.css?h=d6d33ca45fc02e29ca5f">
+  <script tyoe="text/javascript" src="https://benjamin5215.github.io/expandable_block.js" defer></script>
 </head>
 
 <body>
@@ -13,10 +16,10 @@
     <header>
       <h1>Portfolio</h1>
       <div class="nav_links">
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/">Home</a>
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/projects">All Projects</a>
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags">Tags</a>
-        <a class="button" href = "https://github.com/BrackenLo">Github</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/">Home</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/projects">All Projects</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags">Tags</a>
+        <a class="button" href = "https://github.com/benjamin5215">Github</a>
       </div>
     </header>
 
@@ -37,7 +40,7 @@
     
   
 
-  https:&#x2F;&#x2F;brackenlo.github.io&#x2F;processed_images&#x2F;Snake2.622487fde622b7c4.png
+  https:&#x2F;&#x2F;benjamin5215.github.io&#x2F;processed_images&#x2F;Snake2.860ed17b3c704d76.png
 "/>
     
 
@@ -64,7 +67,7 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/cpp">CPP</a>
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/cpp">CPP</a>
                   
         
           
@@ -138,7 +141,15 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/unreal">Unreal</a>
+            
+          
+          
+            
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/unreal">Unreal</a>
                   
         
           
@@ -184,7 +195,11 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/multiplayer">Multiplayer</a>
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/multiplayer">Multiplayer</a>
                   
         
           
@@ -254,7 +269,15 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/university">University</a>
+            
+          
+          
+            
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/university">University</a>
                   
         
           
@@ -276,7 +299,7 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/featured">Featured</a>
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/featured">Featured</a>
                   
         
       </div>
@@ -286,9 +309,33 @@
   <hr>
   
   <div class="content_block">
-    <p>A university unreal engine assessment piece. In this project, I implemented a astar algorithm for 3d navigation which is
-generated in the editor with a collection of other editor debugging tools to go with.</p>
+    <p>A university unreal engine assessment piece. In this project, I implemented a astar algorithm
+for 3d navigation which is generated in the editor with a collection of other editor debugging
+tools to go with.</p>
+<p>I initially created this system with Unreals blueprints however found that it was far too slow
+when in use. The university didn't teach us anything on how to use C++ with Unreal and as such,
+I had to familiarise myself with Unreals altered version of c++, its recommended coding practises,
+and its doos and don'ts.</p>
+<p>The end result was worth it though.</p>
 <h3 id="generation-of-astar-nodes-in-editor">Generation of astar nodes in editor</h3>
+<p>The astar navigation area is a cuboid that can be expanded and scaled in the editor to cover
+a desired area that you want to navigate in. From there, still in the editor, nodes can be
+precalculated and connected using collision rects and line collisions to check where nodes
+can be spawned and which can see each other. These nodes and connections are then stored in
+navigation entity to then be referenced when calculating paths.</p>
+<!-- <figure>
+  <div class = "youtube-embed">
+    <iframe
+        src="https://www.youtube.com/embed/0hZQzF9tuKg"
+        webkitallowfullscreen
+        mozallowfullscreen
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+  <figcaption></figcaption>
+</figure> -->
 <div class = "youtube-embed">
     <iframe
         src="https://www.youtube.com/embed/0hZQzF9tuKg"
@@ -344,8 +391,14 @@ generated in the editor with a collection of other editor debugging tools to go 
     </iframe>
 </div>
 
-<p><br><br></p>
-<h2 id="wip-sorry">WIP (Sorry)</h2>
+<br>
+<hr />
+<p>Just to briefly mention the snake in the room, the giant flying snake/dragon thing is an entity
+that uses Unreals physics joints in segments. In the editor, only the head is spawned which is
+then configured with how many segments and the behaviour of the joints. These are then created
+on spawn.</p>
+<p>I find it quite satisfying to use in conjunction with the astar navigation, seeing it's long tail
+follow freely through and around obstacles.</p>
 
   </div>
 

@@ -3,9 +3,12 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Portfolio - Ben Roberts</title>
-  <link rel="stylesheet" href="https://brackenlo.github.io/style.css?h=1078e384f8f47e7466e6">
-  <script tyoe="text/javascript" src="https://brackenlo.github.io/expandable_block.js" defer></script>
+  <title>
+  
+    Portfolio - Celestelike Raylib
+  </title>
+  <link rel="stylesheet" href="https://benjamin5215.github.io/style.css?h=d6d33ca45fc02e29ca5f">
+  <script tyoe="text/javascript" src="https://benjamin5215.github.io/expandable_block.js" defer></script>
 </head>
 
 <body>
@@ -13,10 +16,10 @@
     <header>
       <h1>Portfolio</h1>
       <div class="nav_links">
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/">Home</a>
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/projects">All Projects</a>
-        <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags">Tags</a>
-        <a class="button" href = "https://github.com/BrackenLo">Github</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/">Home</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/projects">All Projects</a>
+        <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags">Tags</a>
+        <a class="button" href = "https://github.com/benjamin5215">Github</a>
       </div>
     </header>
 
@@ -90,7 +93,11 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/raylib">Raylib</a>
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/raylib">Raylib</a>
                   
         
           
@@ -104,7 +111,7 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/cpp">CPP</a>
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/cpp">CPP</a>
                   
         
           
@@ -154,7 +161,41 @@
           
           
             
-              <a class="button" href = "https:&#x2F;&#x2F;brackenlo.github.io/tags/physics">Physics</a>
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/physics">Physics</a>
+                  
+        
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+              <a class="button" href = "https:&#x2F;&#x2F;benjamin5215.github.io/tags/gamedev">GameDev</a>
                   
         
       </div>
@@ -164,11 +205,53 @@
   <hr>
   
   <div class="content_block">
-    <p><a href="https://github.com/BrackenLo/celestelike_raylib">Find the code here</a></p>
-<p>Celeste is my absolute favourite game and I wanted to see about making a game/demo in the same genre.</p>
-<p>I also wanted to try and get back into using C++, choosing Raylib as the libray</p>
-<p><br><br></p>
-<h2 id="todo-sorry">TODO (Sorry)</h2>
+    <p><a rel="external" href="https://github.com/benjamin5215/celestelike_raylib">Find the code here</a></p>
+<br>
+<hr />
+<p>Celeste is one of my most favourite games and I wanted to see about making a 2d platformer
+game/demo with similar ideas.</p>
+<p>I also wanted to try and get back into using C++, choosing Raylib as the libray.</p>
+<p>The current version contains:</p>
+<ul>
+<li>Physics
+<ul>
+<li>collisions</li>
+<li>Gravity + Jumping</li>
+<li>wall jumping</li>
+</ul>
+</li>
+<li>Gameplay
+<ul>
+<li>characters with differnet abilities</li>
+<li>Character switching</li>
+</ul>
+</li>
+<li>Debug
+<ul>
+<li>Map editor</li>
+<li>Debug menu</li>
+</ul>
+</li>
+</ul>
+<p>The current version available on the repo linked above has two branches, the main and an ECS
+based implementation. I've spent a fair amount of time with ECSs in Rust and found EnTT, a
+popular ECS library written in c++ and wanted to try it.</p>
+<h3 id="build-tools">Build Tools</h3>
+<p>The version on the main branch uses XMake to manage dependencies, build and link the project.
+I chose XMake due to how simple it seemed at the time, allowing me to skip alot of the setup
+and go straight to programming c++.</p>
+<p>After having some issues with dependencies unsupported by XMake later on, I spent some time
+creating <a href="https://benjamin5215.github.io/projects/cmakemake/">CMakeMake</a>, a tool for generating cmake files. A
+lot of my rational for using XMake in the first place is mentioned there. By the end of it,
+I had started using CMake for this project instead however haven't worked on it much since then.</p>
+<h3 id="different-versions">Different Versions</h3>
+<p>I have created many different versions of this project across various different languages,
+Raylib/c++, Bevy/Rust, Macroquad/Rust, Godot/gdscript, Love2D/lua, Raylib/c#. It is a project
+that I am very interested in persuing, just one I have a hard time with scope and envisioning
+how I want it to turn out</p>
+<p>This version, written in c++, is the one I've spent the most time on however I'm currently
+working on another version, written in c++ with Raylib, that takes a lot of the good from
+this version and improves on it with cleaner code and a more clear vision.</p>
 
   </div>
 
